@@ -98,7 +98,7 @@ export const schoolInfo = {
   schoolCode: '55133',
   established: 2002,
   tagline: 'Excellence Through Endeavour',
-  logo: '/assets/logos/vani-new-logo.webp',
+  logo: '/assets/logos/vv3.webp',
   mgiLogo: '/assets/logos/mgi-logo.webp',
   favicon: '/assets/logos/favicon.webp',
   addressLine1: 'No.12, Vembuliamman Koil St,',
