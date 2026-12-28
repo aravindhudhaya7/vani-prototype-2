@@ -322,32 +322,22 @@ button,
 }
 
 .vv-mainnav {
-  background-color: transparent;
-  color: #ffffff;
-  transition: background-color 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
-  border-bottom: 2px solid transparent;
-}
-
-/* Stationed navbar after scrolling past hero: crisp WHITE background */
-.vv-header.is-past-banner .vv-mainnav {
   background-color: #ffffff;
+  color: var(--ink);
   box-shadow: 0 10px 30px rgba(28, 20, 16, 0.12);
   border-bottom: 2px solid var(--brand);
+  transition: background-color 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
 }
 
 .vv-nav-link {
   position: relative;
-  color: rgba(255, 255, 255, 0.94);
+  color: var(--ink);
   text-decoration: none;
   font-size: 12.5px;
   font-weight: 500;
   letter-spacing: 0.14em;
   text-transform: uppercase;
   padding: 0.35rem 0;
-}
-
-.vv-header.is-past-banner .vv-nav-link {
-  color: var(--ink);
 }
 
 .vv-nav-link::after {
@@ -362,26 +352,22 @@ button,
 }
 
 .vv-nav-link:hover {
-  color: #ffffff;
-  transform: translateY(-2px);
-}
-
-.vv-header.is-past-banner .vv-nav-link:hover {
   color: var(--brand);
+  transform: translateY(-2px);
 }
 
 .vv-nav-link:hover::after {
   width: 100%;
 }
 
-/* Both navbar logos get clean white background with proper padding */
+/* Both navbar logos match stationed navbar clean white flat style */
 .vv-logo-box,
 .vv-mgi-box {
   background-color: #ffffff;
-  padding: 6px 12px;
+  padding: 4px 6px;
   border-radius: 6px;
-  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
-  transition: transform 0.28s var(--bounce), padding 0.3s ease, box-shadow 0.28s ease;
+  box-shadow: none;
+  transition: transform 0.28s var(--bounce), padding 0.3s ease;
 }
 
 .vv-logo-box:hover,
@@ -389,13 +375,7 @@ button,
   transform: scale(1.03);
 }
 
-.vv-header.is-past-banner .vv-logo-box,
-.vv-header.is-past-banner .vv-mgi-box {
-  box-shadow: none;
-  padding: 4px 6px;
-}
-
-/* Navbar Vani Logo: larger on mobile (+30px from old small look, safely capped for 360px phones) */
+/* Navbar Vani Logo: larger on mobile (safely capped for 360px phones) */
 .vv-logo-img {
   height: 68px;
   max-width: 245px;
@@ -413,38 +393,23 @@ button,
 
 @media (min-width: 992px) {
   .vv-logo-img {
-    height: 74px;
-  }
-
-  .vv-header.is-past-banner .vv-logo-img {
     height: 62px;
   }
 }
 
 .vv-mgi-nav-logo {
-  height: 54px;
+  height: 65px;
   width: auto;
   object-fit: contain;
   transition: height 0.3s ease;
 }
 
-.vv-header.is-past-banner .vv-mgi-nav-logo {
-  height: 65px;
-}
-
-/* Mobile Menu Toggle Button — crisp on both transparent hero & white scrolled navbar */
+/* Mobile Menu Toggle Button — matches stationed navbar */
 .vv-menu-btn {
   width: 44px;
   height: 44px;
   border-radius: 999px;
-  border: 1.5px solid rgba(255, 255, 255, 0.7);
-  background: rgba(28, 20, 16, 0.35);
-  color: #ffffff;
-  backdrop-filter: blur(8px);
-}
-
-.vv-header.is-past-banner .vv-menu-btn {
-  border-color: rgba(28, 20, 16, 0.25);
+  border: 1.5px solid rgba(28, 20, 16, 0.25);
   background: var(--brand-soft);
   color: var(--ink);
 }
